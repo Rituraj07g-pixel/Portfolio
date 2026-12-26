@@ -19,4 +19,4 @@ GitHub: (https://github.com/Rituraj07g-pixel)
 
 # About this Repository
 
-This repository contains my learning journey, technical skills, project, and future goals
+This repository contains my learning journey, technical skills, project, and future goalsIncorrect temporary information
