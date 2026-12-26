@@ -1,15 +1,22 @@
-# Education
+# Education 
 
-# --> Academic Background
+# Academic Background
 
-- College Name: Physics Wallah Insitute of Innovation
-- Degree: Bachler of Technology
-- Branch: Computer Science and AI
-- Year: 1st sem of 1st year
+- College Name: PhysicsWallah Institute of Innovation
+- Degree: Bachelor of Technology (B.Tech)
+- Branch: Computer Science and Artificial Intelligence (CSAI)
+- Academic Year: 1st Year (1st Semester)
 
-# --> Learning Areas
+# Learning Areas 
 
 - Programming Fundamentals
-- Data Structures
+- Data Structures and Algorithms
 - Computer Networks
 - Software Development
+
+# Academic Interests
+
+- Exploring new technologies
+- Improving problem-solving skills
+- Learning programming languages
+- Building real-world projects
